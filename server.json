@@ -1,0 +1,57 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.lemongauge/used-car-reliability",
+  "title": "LemonGauge: Used Car Reliability, VIN Decoder & TSB MCP",
+  "description": "Used car engine reliability scores, NHTSA complaint rates, OEM TSBs, repair costs & VIN screening.",
+  "version": "1.0.1",
+  "websiteUrl": "https://lemongauge.com",
+  "icons": [
+    {
+      "src": "https://lemongauge.com/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/lemongauge/lemongauge-docs",
+    "source": "github",
+    "id": "1482991750"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://lemongauge.com/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "paymentProtocol": "x402",
+      "x402Version": 2,
+      "mode": "live",
+      "freePreviewDailyLimit": 15,
+      "pricing": {
+        "freeTools": [
+          "list_supported_vehicles",
+          "submit_feedback_or_vehicle_request"
+        ],
+        "singleLookupOverflowUsd": "0.01",
+        "singleLookupOverflowAtomic": "10000",
+        "batchScreenListingsUsd": "0.05",
+        "batchScreenListingsAtomic": "50000"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x9899bc4Dff61de1D2EDEEC6be696628F0E4Ca5dD",
+      "x402ManifestUrl": "https://lemongauge.com/.well-known/x402.json",
+      "mcpServerCardUrl": "https://lemongauge.com/.well-known/mcp.json",
+      "llmsTxtUrl": "https://lemongauge.com/llms.txt",
+      "supportEmail": "support@lemongauge.com",
+      "supportedMakes": 16,
+      "supportedModels": 42,
+      "powertrainSetups": 104,
+      "vehicleYearPages": 715
+    }
+  }
+}
