@@ -7,6 +7,11 @@ Empirical used-car reliability database and Streamable-HTTP MCP / x402 API at [l
 - **MCP Server Card:** `https://lemongauge.com/.well-known/mcp.json`
 - **x402 Service Manifest (v2, Base USDC):** `https://lemongauge.com/.well-known/x402.json`
 - **LLM Documentation Index:** `https://lemongauge.com/llms.txt`
+- **Full Catalog Reference (Markdown):** `https://lemongauge.com/llms-full.txt`
+- **Markdown Page Mirrors:** Append `.md` to any vehicle, model, comparison, or defect URL (e.g. `https://lemongauge.com/ford/f-150/2019/3.5-ecoboost.md`)
+
+## Data Pipeline & Transcript Grounding
+Powertrain risk scores combine sales-adjusted NHTSA ODI filings, NHTSA vPIC VIN mappings, deduplicated factory TSBs, and timestamped mechanic teardown citations extracted with the [Supadata Transcript API](https://supadata.ai/?ref=lemongauge) *(partner link)*.
 
 ## Tools
 | Tool | Pricing | Purpose |
