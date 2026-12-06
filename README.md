@@ -2,7 +2,7 @@
 
 [![LemonGauge MCP connector](https://glama.ai/mcp/connectors/com.lemongauge/used-car-reliability/badges/score.svg)](https://glama.ai/mcp/connectors/com.lemongauge/used-car-reliability)
 
-Hosted Streamable-HTTP Model Context Protocol (`MCP`) server and `x402` v2 API providing used-vehicle engine and transmission reliability intelligence across **16 makes, 42 high-volume US models (2015–2024), 104 distinct powertrain cohorts, and 715 model-year reports**. Scores ground **141,842 sales-adjusted NHTSA ODINO owner filings**, **33,565 deduplicated factory Technical Service Bulletins (TSBs)**, independent shop repair estimates, OEM part/fluid SKUs, and ISO-3779 + NHTSA vPIC 17-digit VIN screening.
+Hosted Streamable-HTTP Model Context Protocol (`MCP`) server and `x402` v2 API providing used-vehicle engine and transmission reliability intelligence across **16 makes, 42 high-volume US models (2015–2024), 104 distinct powertrain cohorts, and 715 model-year reports**. Scores ground **141,842 sales-adjusted NHTSA ODI owner filings**, **33,565 deduplicated factory Technical Service Bulletins (TSBs)**, independent shop repair estimates, OEM part/fluid SKUs, and ISO-3779 + NHTSA vPIC 17-digit VIN screening.
 
 ## Endpoints & Discovery
 
@@ -16,6 +16,7 @@ Hosted Streamable-HTTP Model Context Protocol (`MCP`) server and `x402` v2 API p
 - **LLM Documentation Index:** https://lemongauge.com/llms.txt
 - **Full Catalog Reference (Markdown):** https://lemongauge.com/llms-full.txt
 - **Markdown Page Mirrors:** Append `.md` (or send `Accept: text/markdown`) to any vehicle, model, comparison, or defect URL — e.g. `https://lemongauge.com/ford/f-150/2019/3.5-ecoboost.md`
+- **Privacy Policy & Terms:** [Privacy Policy](https://lemongauge.com/privacy/) | [Terms of Service](https://lemongauge.com/terms/)
 - **Support:** `support@lemongauge.com`
 
 ## Quick Start (Zero-Config Free Preview)
