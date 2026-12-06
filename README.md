@@ -2,7 +2,7 @@
 
 [![LemonGauge MCP connector](https://glama.ai/mcp/connectors/com.lemongauge/used-car-reliability/badges/score.svg)](https://glama.ai/mcp/connectors/com.lemongauge/used-car-reliability)
 
-Hosted Streamable-HTTP Model Context Protocol (`MCP`) server and `x402` v2 API providing used-vehicle engine and transmission reliability intelligence across **16 makes, 42 high-volume US models (2015–2024), 104 distinct powertrain cohorts, and 715 model-year reports**. Scores ground **141,842 sales-adjusted NHTSA ODI owner filings**, **33,565 deduplicated factory Technical Service Bulletins (TSBs)**, independent shop repair estimates, OEM part/fluid SKUs, and ISO-3779 + NHTSA vPIC 17-digit VIN screening.
+Hosted Streamable-HTTP Model Context Protocol (`MCP`) server and `x402` v2 API providing used-vehicle engine and transmission reliability intelligence across **16 makes, 42 high-volume US models (2015–2024), 104 distinct powertrain cohorts, and 715 model-year reports**. Scores ground **154,578 sales-adjusted NHTSA ODI owner filings**, **35,637 deduplicated factory Technical Service Bulletins (TSBs)**, independent shop repair estimates, OEM part/fluid SKUs, and ISO-3779 + NHTSA vPIC 17-digit VIN screening.
 
 ## Endpoints & Discovery
 
@@ -137,7 +137,7 @@ When the 15 calls/day per-IP free preview quota is exceeded (or when calling `ba
 | `get_engine_report` | 15/day free preview, then `$0.01` USDC | Year-aware risk score (`0-100`), NHTSA complaint rate per 10k sold, TSBs, shop estimates, and lot checklist |
 | `decode_vin_reliability` | 15/day free preview, then `$0.01` USDC | Validate ISO-3779 check digit, decode via NHTSA vPIC, and map the exact powertrain report |
 | `compare_engines` | 15/day free preview, then `$0.01` USDC | Search and fetch side-by-side powertrain and rival vehicle comparisons (57 matchups) |
-| `search_defects_and_tsbs` | 15/day free preview, then `$0.01` USDC | Search 20 factory defect hubs and 33,565 OEM Technical Service Bulletins across 104 engines |
+| `search_defects_and_tsbs` | 15/day free preview, then `$0.01` USDC | Search 20 factory defect hubs and 35,637 OEM Technical Service Bulletins across 104 engines |
 | `batch_screen_listings` | `$0.05` USDC (`50000` atomic units) | Screen up to 25 candidate VINs or year/make/model specs ranked safest-to-riskiest with repair reserves |
 | `submit_feedback_or_vehicle_request` | Free (`$0.00`) | Report shop factual corrections, bugs, or missing vehicle coverage requests |
 
